@@ -42,6 +42,7 @@ section.wrap { padding-top: var(--gap); }
 h1 { font-size: clamp(84px, 7.8vw, 112px); line-height: 0.95; }
 .lead { font-size: 21px; line-height: 1.55; color: var(--soft); max-width: 560px; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 26px; border-radius: 28px; background: var(--ink); color: var(--night); font-weight: 600; font-size: 16px; }
+.btn:hover, .top .get:hover { background: #fff; color: var(--night); }
 .note { display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--soft); }
 .hero .phone { --s: 0.82; margin-right: 40px; }
 
